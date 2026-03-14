@@ -9,11 +9,3 @@ Precision pollination actuator mimicking natural insect pollination via vibratio
 Dual-domain sensing — soil (NPK, pH, moisture) + air (CO₂, humidity, VOC)
 Federated learning at the cloud layer for continuous model improvement
 Solar-assisted drones with autonomous docking and wireless charging
-
-👨‍💻 Inventors
-
-Dr. T. Sunil Kumar — Head & Professor, Dept. of CSE (CyS, DS) & AI&DS, VNRVJIET
-Ms. M. Sreevibha — Dept. of CSE (CyS, DS) & AI&DS, VNRVJIET
-
-🏛️ Applicant
-Vallurupalli Nageswara Rao Vignana Jyothi Institute of Engineering and Technology (VNRVJIET), Hyderabad, Telangana, India.
